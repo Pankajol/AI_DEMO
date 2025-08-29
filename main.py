@@ -70,21 +70,21 @@ safety_settings = [
 ]
 
 #layout
-st.set_page_config(page_title="AI Image Analyzer with Gemini", page_icon="🔎", layout="centered")
+st.set_page_config(page_title="AI Image Analyzer with PankajalAI", page_icon="🔎", layout="centered")
 col1, col2 , col3 = st.columns([1,2,1])
 with col2:
-    st.image("https://developers.generativeai.google/static/images/brand/logo_generativeai_64px.png", width=100)
-    st.image("https://miro.medium.com/v2/resize:fit:1400/1*X3bX8kYkLZ4b7jv4eXl9RQ.png", width=300)
+    st.image("https://avatars.githubusercontent.com/u/143100868?s=400&u=429d19f0c4033f35e85af757609fe8206d7d593c&v=4", width=100)
+    # st.image("https://miro.medium.com/v2/resize:fit:1400/1*X3bX8kYkLZ4b7jv4eXl9RQ.png", width=300)
 
 
 
 
 # Streamlit UI
-st.title("🔎 AI Image Analyzer with Gemini")
+st.title("🔎 AI Image Analyzer with PankajalAI")
 
 uploaded_file = st.file_uploader("Upload an image", type=["jpg", "jpeg", "png"])
 
-submit_button = st.button("Generate Image Response")
+# submit_button = st.button("Generate Image Response")
 
 if uploaded_file:
     image = Image.open(uploaded_file)
